@@ -1,0 +1,17 @@
+{
+    "@@locale": "fr",
+    "settings": "Paramètres",
+    "darkTheme": "Thème sombre",
+    "todoListTitle": "Ma liste de tâches",
+    "menu": "Menu",
+    "rateApp": "Evaluer l'application",
+    "addNewNote": "Ajouter une nouvelle note",
+    "add": "Ajouter",
+    "language": "Langue",
+    "notNotes": "pas de notes",
+    "deleted": "Panier",
+    "deletedIsnull": "Non supprime",
+    "deletedClear": "Vider le panier?",
+    "delete": "Supprimer",
+    "not": "Non"
+}

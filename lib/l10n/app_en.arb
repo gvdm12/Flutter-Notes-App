@@ -1,0 +1,17 @@
+{
+    "@@locale": "en",
+    "settings": "Settings",
+    "darkTheme": "Dark Theme",
+    "todoListTitle": "MY NOTES",
+    "menu": "Menu",
+    "rateApp": "Rate App",
+    "addNewNote": "Add New Note",
+    "add": "Add",
+    "language": "Language",
+    "notNotes": "not notes",
+    "deleted": "Deleted Notes",
+    "deletedIsnull": "Not deleted notes",
+    "deletedClear": "Clear cache?",
+    "delete": "delete",
+    "not": "No"
+}

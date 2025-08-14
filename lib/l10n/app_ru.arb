@@ -1,0 +1,17 @@
+{
+    "@@locale": "ru",
+    "settings": "Настройки",
+    "darkTheme": "Тёмная тема",
+    "todoListTitle": "СПИСОК МОИХ ДЕЛ",
+    "menu": "Меню",
+    "rateApp": "Оценить приложение",
+    "addNewNote": "Добавить новую заметку",
+    "add": "добавить",
+    "language": "Язык / Language",
+    "notNotes": "нет записей",
+    "deleted": "Корзина",
+    "deletedIsnull": "Корзина пуста",
+    "deletedClear": "Очистить корзину?",
+    "delete": "Удалить",
+    "not": "Отмена"
+}

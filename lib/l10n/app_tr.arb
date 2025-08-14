@@ -1,0 +1,17 @@
+{
+    "@@locale": "tr",
+    "settings": "Ayarlar",
+    "darkTheme": "Koyu Tema",
+    "todoListTitle": "NOTLARIM",
+    "menu": "Menü",
+    "rateApp": "Uygulamayı Değerlendir",
+    "addNewNote": "Yeni Not Ekle",
+    "add": "Ekle",
+    "language": "Dil",
+    "notNotes": "not yok",
+    "deleted": "Sepet",
+    "deletedIsnull": "Sepet boş",
+    "deletedClear": "Boş çöp?",
+    "delete": "Silmek",
+    "not": "Hayir"
+}
