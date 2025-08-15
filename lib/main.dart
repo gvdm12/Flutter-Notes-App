@@ -36,7 +36,7 @@ void main() async {
                 Locale('ru'),
                 Locale('fr'),
                 Locale('tr'),
-                Locale('ru', 'KUM'),
+                Locale('ru'),
               ],
               localizationsDelegates: const [
                 AppLocalizations.delegate,
